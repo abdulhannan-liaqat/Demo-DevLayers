@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard UI</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+   
+    <aside class="sidebar">
+        <div class="sidebar__logo">
+            DevLayers
+        </div>
+
+        <nav class="sidebar__nav">
+            <a href="../html/dashboard.html" class="sidebar__link sidebar__link--active">Dashboard</a>
+            <a href="../html/users.html" class="sidebar__link">Users</a>
+            <a href="../html/orders.html" class="sidebar__link">Orders</a>
+            <a href="../html/projects.html" class="sidebar__link">Projects</a>
+            <a href="../html/about.html" class="sidebar__link ">About</a>
+        </nav>
+    </aside>
+
+    <main class="dashboard">
+
+        <header class="header">
+            <input type="text" placeholder="Search..." class="header__search">
+
+            <div class="header__right">
+                <span class="header__notification">🔔</span>
+
+                <div class="header__profile">
+                    <img src="../images/boy.jpg" alt="User">
+                    <span>AbdulHannan Liaqat</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="stats">
+
+            <article class="card">
+                <h3 class="card__title">Total Users</h3>
+                <p class="card__value">1,250</p>
+            </article>
+
+            <article class="card">
+                <h3 class="card__title">Total Orders</h3>
+                <p class="card__value">860</p>
+            </article>
+
+            <article class="card">
+                <h3 class="card__title">Revenue</h3>
+                <p class="card__value">$12,500</p>
+            </article>
+
+            <article class="card">
+                <h3 class="card__title">Active Projects</h3>
+                <p class="card__value">24</p>
+            </article>
+
+        </section>
+
+        <section class="content">
+
+            <section class="orders-page__table">
+                <h2>Recent Orders</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Status</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        
+                        <tr>
+                            <td>#1001</td>
+                            <td>Ali Khan</td>
+                            <td><span class="status completed">Completed</span></td>
+                            <td>$120</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1002</td>
+                            <td>Ahmed</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td>$80</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1003</td>
+                            <td>Usman</td>
+                            <td><span class="status completed">Completed</span></td>
+                            <td>$250</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1004</td>
+                            <td>Bilal</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td>$60</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <aside class="profile">
+
+                <img src="../images/boy.jpg" alt="Profile" class="profile__image">
+
+                <h2 class="profile__name">
+                    Abdul Hannan
+                </h2>
+
+                <p class="profile__position">
+                    Backend Developer
+                </p>
+
+                <div class="profile__info">
+                    <p>Email: abdulhannan6729@gmail.com</p>
+                    <p>Phone: 0303-3200944</p>
+                    <p>Location: Rahim Yar Khan</p>
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

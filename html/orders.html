@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard UI</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar__logo">
+            DevLayers
+        </div>
+
+        <nav class="sidebar__nav">
+            <a href="../html/dashboard.html" class="sidebar__link ">Dashboard</a>
+            <a href="../html/users.html" class="sidebar__link">Users</a>
+            <a href="../html/orders.html" class="sidebar__link sidebar__link--active">Orders</a>
+            <a href="../html/projects.html" class="sidebar__link">Projects</a>
+            <a href="../html/about.html" class="sidebar__link ">About</a>
+        </nav>
+    </aside>
+
+    <main class="dashboard">
+
+        <header class="header">
+            <h1>Orders</h1>
+
+            <div class="header__right">
+                <input type="text" placeholder="Search Orders..." class="header__search">
+
+                <button class="btn">
+                    + New Order
+                </button>
+            </div>
+        </header>
+
+        <section class="orders-page">
+
+            <div class="orders-page__header">
+                <h2>Recent Orders</h2>
+            </div>
+
+            <div class="orders-page__table-container">
+
+                <table class="orders-page__table">
+
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer Name</th>
+                            <th>Status</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>#1001</td>
+                            <td>Ali Khan</td>
+                            <td>
+                                <span class="status completed">
+                                    Completed
+                                </span>
+                            </td>
+                            <td>$250</td>
+                            <td>15 Jun 2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1002</td>
+                            <td>Ahmed Raza</td>
+                            <td>
+                                <span class="status pending">
+                                    Pending
+                                </span>
+                            </td>
+                            <td>$180</td>
+                            <td>15 Jun 2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1003</td>
+                            <td>Usman Tariq</td>
+                            <td>
+                                <span class="status completed">
+                                    Completed
+                                </span>
+                            </td>
+                            <td>$420</td>
+                            <td>14 Jun 2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1004</td>
+                            <td>Bilal Ahmed</td>
+                            <td>
+                                <span class="status cancelled">
+                                    Cancelled
+                                </span>
+                            </td>
+                            <td>$90</td>
+                            <td>14 Jun 2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1005</td>
+                            <td>Hassan Ali</td>
+                            <td>
+                                <span class="status pending">
+                                    Pending
+                                </span>
+                            </td>
+                            <td>$310</td>
+                            <td>13 Jun 2026</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+</body>
+
+</html>
